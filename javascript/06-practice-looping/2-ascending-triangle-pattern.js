@@ -2,7 +2,7 @@
 
 const readline = require('readline-sync');
 
-const inputSize = readline.question('Enter size: ');
+const inputSize = Number(readline.question('Enter size: '));
 
 let str = '';
 
