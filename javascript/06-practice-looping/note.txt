@@ -1,0 +1,88 @@
+Brief Description: 
+Practice loops and iteration in JavaScript. 
+Write three scripts that read a size from the user and print a pattern of asterisks based on that size.
+
+// ================================================================================================= //
+
+Task 1: Square Pattern
+
+Description: Write a script that prompts the user for a size, then prints a solid square of asterisks whose width and height both equal that size.
+
+Sample Run:
+  Enter size: 5
+
+  *****
+  *****
+  *****
+  *****
+  *****
+
+Another Sample Run:
+  Enter size: 3
+
+  ***
+  ***
+  ***
+
+Requirements: 
+The size must be read from standard input rather than hard-coded. 
+The square must contain exactly size rows, and each row must contain exactly size asterisks. 
+The rows must be produced by a loop, not by writing out each line manually. 
+The program must produce correct results for any valid size entered, not only the sample values.
+
+// ================================================================================================= //
+
+Task 2: Ascending Triangle Pattern
+
+Description: Write a script that prompts the user for a size, then prints a left-aligned triangle of asterisks that grows by one asterisk on each new line.
+
+Sample Run:
+  Enter size: 4
+  *
+  **
+  ***
+  ****
+
+Another Sample Run:
+  Enter size: 6
+  *
+  **
+  ***
+  ****
+  *****
+  ******
+
+Requirements: 
+The size must be read from standard input rather than hard-coded. 
+The output must contain exactly size rows. 
+The first row must contain a single asterisk, and every following row must contain exactly one more asterisk than the row above it, so that the final row contains size asterisks. 
+Both the rows and the asterisks within each row must be produced by loops, not by writing out each line manually. 
+The program must produce correct results for any valid size entered, not only the sample values.
+
+// ================================================================================================= //
+
+Task 3: Descending Triangle Pattern
+
+Description: Write a script that prompts the user for a size, then prints a left-aligned triangle of asterisks that shrinks by one asterisk on each new line.
+
+Sample Run:
+  Enter size: 4
+  ****
+  ***
+  **
+  *
+
+Another Sample Run:
+  Enter size: 5
+  *****
+  ****
+  ***
+  **
+  *
+
+Requirements: 
+The size must be read from standard input rather than hard-coded. 
+The output must contain exactly size rows. 
+The first row must contain size asterisks, and every following row must contain exactly one fewer asterisk than the row above it, so that the final row contains a single asterisk. 
+Both the rows and the asterisks within each row must be produced by loops, not by writing out each line manually. 
+The program must produce correct results for any valid size entered, not only the sample values.
