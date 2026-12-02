@@ -1,0 +1,22 @@
+Brief Description: 
+Practice conditional statements and number checks in JavaScript. 
+Write a script that reads a number from the user and determines whether it is even or odd.
+
+Task: Even or Odd Checker
+File Name: index.js
+
+Description: Write a script that prompts the user for a number, then prints a sentence stating whether that number is even or odd.
+
+Sample Run:
+  Enter a number: 5
+  5 is odd
+
+Another Sample Run:
+  Enter a number: 8
+  8 is even
+
+Requirements: 
+The number must be read from standard input rather than hard-coded. 
+The output line must echo back the number the user entered, followed by either even or odd. 
+The program must produce correct results for any valid integer entered, not only the sample values.
+
