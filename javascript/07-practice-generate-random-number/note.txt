@@ -1,0 +1,40 @@
+Brief Description: 
+Practice writing functions and generating random numbers in JavaScript. 
+Write a script that asks the user for a range, then uses your own reusable function to produce a random number inside that range.
+
+Task: Random Number Generator
+File Name: index.js
+
+Description: 
+Write a script that prompts the user for a minimum and a maximum value, then prints a random whole number that falls between them. 
+The random number must be produced by a function you write yourself, using exactly this signature:
+
+function generateRandomNumber(min, max) {
+
+}
+
+The program must:
+Prompt the user to enter a minimum number.
+Prompt the user to enter a maximum number.
+Call generateRandomNumber(min, max) with the two values the user entered.
+Print a sentence showing the range and the number that was generated.
+
+Sample Run:
+Enter minimum: 1
+Enter maximum: 10
+
+Random number between 1 and 10: 7
+
+Another Sample Run:
+Enter minimum: 50
+Enter maximum: 100
+
+Random number between 50 and 100: 83
+
+Requirements: 
+Both the minimum and the maximum must be read from standard input rather than hard-coded. 
+The function must be named generateRandomNumber and must accept min and max as parameters. 
+It must return the generated number rather than printing it, so the printing happens outside the function. 
+The result must always be a whole number, and it must be able to land on both min and max themselves, not just the values in between. 
+Running the program repeatedly with the same range should not always give the same answer. 
+The program must produce correct results for any valid range entered, not only the sample values.
