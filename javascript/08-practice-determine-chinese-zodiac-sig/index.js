@@ -41,6 +41,6 @@ function determineChineseZodiac(year) {
   }
 }
 
-const zodiacName = determineChineseZodiac(inputYear);
+const chineseZodiacName = determineChineseZodiac(inputYear);
 
-console.log(`\nThe Chinese zodiac for year ${inputYear} is ${zodiacName}`);
+console.log(`\nThe Chinese zodiac for year ${inputYear} is ${chineseZodiacName}`);
