@@ -11,9 +11,9 @@ const inputYear = Number(readline.question('Enter a year: '));
  */
 function determineChineseZodiac(year) {
   const CHINESE_YEAR_CYCLE = 12;
-  const chineseYear = year % CHINESE_YEAR_CYCLE;
+  const cycleChineseYear = year % CHINESE_YEAR_CYCLE;
 
-  switch(chineseYear) {
+  switch(cycleChineseYear) {
     case 0:
       return 'monkey';
     case 1:
