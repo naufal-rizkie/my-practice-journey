@@ -38,6 +38,8 @@ function determineChineseZodiac(year) {
       return 'horse';
     case 11:
       return 'sheep';
+    default:
+      return 'unknown';
   }
 }
 
