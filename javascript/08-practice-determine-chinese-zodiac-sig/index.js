@@ -5,7 +5,7 @@ const readline = require('readline-sync');
 const inputYear = Number(readline.question('Enter a year: '));
 
 /**
- * Determine Chinese Zodiac Sign based on the given year
+ * Function to determine Chinese Zodiac Sign based on the given year
  * @param {number} year 
  * @returns {string} Chinese Zodiac name
  */
