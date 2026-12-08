@@ -1,0 +1,45 @@
+'use strict';
+
+const readline = require('readline-sync');
+
+const inputYear = Number(readline.question('Enter a year: '));
+
+/**
+ * Determine Chinese Zodiac Sign based on the repeating 12-year cycle.
+ * @param {number} year 
+ */
+function determineChineseZodiac(year) {
+  const CHINESE_YEAR_CYCLE =12 
+  const chineseYear = year % CHINESE_YEAR_CYCLE;
+
+  switch(chineseYear) {
+    case 0:
+      return 'monkey';
+    case 1:
+      return 'rooster';
+    case 2:	
+      return 'dog';
+    case 3:
+      return 'pig';
+    case 4:	
+      return 'Rat';
+    case 5:	
+      return 'ox';
+    case 6:
+      return 'tiger';
+    case 7:	
+      return 'rabbit';
+    case 8: 
+      return 'dragon';
+    case 9:	
+      return 'snake';
+    case 10:	
+      return 'horse';
+    case 11:
+      return 'sheep';
+  }
+}
+
+const result = determineChineseZodiac(inputYear);
+
+console.log(`\nThe Chinese zodiac for year ${inputYear} is ${result}`);
