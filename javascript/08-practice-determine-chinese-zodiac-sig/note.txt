@@ -1,0 +1,33 @@
+Brief Description: Practice working with cyclical data and template literals in JavaScript. Write a script that reads a year from the user and determines its Chinese zodiac sign based on the repeating 12-year cycle, saving your work inside assignments/08-determine-chinese-zodiac-sign/.
+
+Setup Reminder: Create the 08-determine-chinese-zodiac-sign directory inside the assignments/ folder in your GitHub repository. If you are unsure how to set up the directory structure or manage your repository, review the previous module materials or reach out to your Career Expert for assistance.
+
+Background
+The Chinese zodiac is determined by the year, following a repeating 12-year cycle:
+
+Year	Zodiac Sign
+0	Monkey
+1	Rooster
+2	Dog
+3	Pig
+4	Rat
+5	Ox
+6	Tiger
+7	Rabbit
+8	Dragon
+9	Snake
+10	Horse
+11	Sheep
+After year 11 the cycle repeats from the beginning, returning to Monkey, just like the hands of a clock looping back to the start. Year 12 is Monkey, year 13 is Rooster, and so on.
+
+Task: Chinese Zodiac Sign
+File Name: index.js
+
+Description: Write a script that prompts the user for a year, determines the matching Chinese zodiac animal from the 12-year cycle described above, and prints the result in a sentence.
+
+Sample Run:
+
+  Enter a year: 1963
+
+  The Chinese zodiac for year 1963 is rabbit
+Requirements: The year must be read from standard input rather than hard-coded. Your program must return the correct animal for any year entered, not only the sample value. You are required to use a JavaScript template literal to log the output sentence. Spacing and the blank line in the sample run must be matched exactly.
